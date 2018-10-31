@@ -1,8 +1,6 @@
+# This project allows you to pull articles side-by-side from Wikipedia using the MediaWiki Web API.
 
-# Weather App with Geo-location and APIs using JavaScript
+The agile user stories were:
 
-I had to implement the following user stories:
-
-* User can view the weather in his/her current location.
-* User can toggle the temperature unit (Celsius or Fahrenheit).
-* Weather icon or background image will change depending on weather conditions.
+* Users can type queries in a search box and view the resulting Wikipedia entries.
+* Users can view random Wikipedia articles by clicking a button.
